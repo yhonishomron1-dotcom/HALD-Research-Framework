@@ -1,0 +1,14 @@
+{
+ "runs_per_arm": 2000,
+ "lines": [
+  "EXP-01 shock=0.0 commitment=0.2: gain= -93.8 95% CI [-129.4, -58.2]",
+  "EXP-01 shock=0.0 commitment=0.8: gain= -112.5 95% CI [-154.6, -70.5]",
+  "EXP-01 shock=0.05 commitment=0.2: gain= -27.7 95% CI [-47.1, -8.4]",
+  "EXP-01 shock=0.05 commitment=0.8: gain= -24.9 95% CI [-47.4, -2.4]",
+  "EXP-01 shock=0.2 commitment=0.2: gain= 7.6 95% CI [-0.7, 15.8]",
+  "EXP-01 shock=0.2 commitment=0.8: gain= 16.7 95% CI [7.0, 26.3]",
+  "EXP-03 failure_cost=0.0: change in rate=0.000 95% CI [0.000, 0.000]",
+  "EXP-03 failure_cost=0.5: change in rate=0.051 95% CI [0.042, 0.061]",
+  "EXP-03 failure_cost=1.0: change in rate=0.113 95% CI [0.099, 0.127]"
+ ]
+}

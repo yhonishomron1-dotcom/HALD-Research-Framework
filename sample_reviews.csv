@@ -1,0 +1,5 @@
+seed,stop_reason,step,p_success,value_continue,value_abandon,commitment_cost,abandon,drivers,trigger
+30003,exhausted,8,0,0.0,32.300495372901366,37.5,False,(),behavioural
+30043,exhausted,9,1.2258925677115033e-27,1.838838851567255e-25,34.08451092761038,37.5,False,(),behavioural
+30061,exhausted,11,0,0.0,31.1996196672021,37.5,False,(),behavioural
+30071,exhausted,11,6.581366915937095e-26,9.872050373905642e-24,31.218803098884926,37.5,False,(),behavioural

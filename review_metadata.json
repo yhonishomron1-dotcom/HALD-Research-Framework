@@ -1,0 +1,20 @@
+{
+ "python": "3.12.3",
+ "seeds": [
+  40000,
+  42000
+ ],
+ "model_sha256": "4e1dd8075c10d26d54411b8edd537f1d29cc1f064980384a7289428148bc4f2f",
+ "default_env": {
+  "steps": 100,
+  "resources": 100.0,
+  "shock_rate": 0.05,
+  "switch_cost": 0.02,
+  "failure_cost": 1.0,
+  "power": 0.5,
+  "running_cost": 0.5,
+  "alternative": 20.0,
+  "salvage": 0.8,
+  "diminishing": 0.5
+ }
+}

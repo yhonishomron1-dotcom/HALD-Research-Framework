@@ -1,0 +1,36 @@
+{
+ "python": "3.12.3",
+ "seeds": [
+  30000,
+  32000
+ ],
+ "model_sha256": "4abc5976613163a89b0435d5f919d32bcaa306f4a0fc3df299c0762c2fc72897",
+ "default_agent": {
+  "ambition": 0.5,
+  "risk_tolerance": 0.5,
+  "commitment": 0.5,
+  "persistence": 0.5,
+  "adaptability": 0.5,
+  "capability": 0.5,
+  "judgement": 0.5,
+  "feedback": 0.5
+ },
+ "default_env": {
+  "steps": 100,
+  "resources": 100.0,
+  "shock_rate": 0.05,
+  "switch_cost": 0.02,
+  "failure_cost": 1.0,
+  "power": 0.5,
+  "running_cost": 0.5,
+  "alternative": 20.0,
+  "salvage": 0.8,
+  "diminishing": 0.5
+ },
+ "rule": {
+  "min_trials": 5,
+  "margin": 0.1,
+  "memory": 0.95,
+  "resource_reviews": false
+ }
+}
